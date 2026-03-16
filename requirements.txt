@@ -1,0 +1,20 @@
+# QMT 多账户并发交易系统依赖
+
+# xtquant — miniQMT SDK (需手动安装或从 QMT 客户端目录复制)
+# xtquant
+
+# 数据校验
+pydantic>=2.0,<3.0
+pydantic-settings>=2.0,<3.0
+
+# 日志
+loguru>=0.7,<1.0
+
+# 定时任务
+APScheduler>=3.10,<4.0
+
+# YAML 配置解析
+PyYAML>=6.0,<7.0
+
+# Python 3.9 类型注解兼容
+eval_type_backport>=0.2.0

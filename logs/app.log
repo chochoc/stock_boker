@@ -1,0 +1,17 @@
+2026-03-16 20:15:03.897 | INFO     | src.utils.logger:setup_logger:88 | 日志系统初始化完成
+2026-03-16 20:15:03.898 | INFO     | __main__:main:17 | 开始初始化数据库...
+2026-03-16 20:15:03.905 | INFO     | src.config.database:_create_tables:357 | 数据库表创建/验证完成 (6 张表)
+2026-03-16 20:15:03.905 | INFO     | src.config.database:initialize:322 | 数据库初始化完成: /Users/james/git/Stock/data/trade.db (WAL=True)
+2026-03-16 20:15:03.905 | INFO     | src.config.database:insert_seed_data:363 | 种子数据插入完成 (3 家券商)
+2026-03-16 20:15:03.905 | INFO     | __main__:main:31 | 数据库表列表: ['broker_account', 'daily_settlement', 'fund_snapshot', 'order_log', 'position', 'risk_event', 'sqlite_sequence']
+2026-03-16 20:15:03.906 | INFO     | __main__:main:35 |   券商: 中信建投 (cjt)
+2026-03-16 20:15:03.906 | INFO     | __main__:main:35 |   券商: 华泰证券 (ht)
+2026-03-16 20:15:03.906 | INFO     | __main__:main:35 |   券商: 招商证券 (zs)
+2026-03-16 20:15:03.906 | INFO     | __main__:main:37 | 数据库初始化完成 ✅
+2026-03-16 20:26:04.268 | INFO     | src.utils.logger:setup_logger:88 | 日志系统初始化完成
+2026-03-16 20:26:04.276 | INFO     | src.config.database:_create_tables:359 | 数据库表创建/验证完成 (6 张表)
+2026-03-16 20:26:04.276 | INFO     | src.config.database:initialize:324 | 数据库初始化完成: /Users/james/git/Stock/data/trade.db (WAL=True)
+2026-03-16 20:26:04.303 | DEBUG    | src.config.accounts:load_accounts:68 | 加载券商配置: 中信建投 (cjt), session=101, active=True
+2026-03-16 20:26:04.304 | DEBUG    | src.config.accounts:load_accounts:68 | 加载券商配置: 华泰证券 (ht), session=102, active=True
+2026-03-16 20:26:04.304 | DEBUG    | src.config.accounts:load_accounts:68 | 加载券商配置: 招商证券 (zs), session=103, active=True
+2026-03-16 20:26:04.304 | INFO     | src.config.accounts:load_accounts:71 | 共加载 3 家券商配置

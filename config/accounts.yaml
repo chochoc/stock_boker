@@ -1,0 +1,71 @@
+# ==================== 券商账户配置 ====================
+# 每个 QMT 客户端对应一个配置块
+# 修改后重启系统生效
+
+brokers:
+  # ────────────── 中信建投 ──────────────
+  - broker_id: "cjt"
+    broker_name: "中信建投"
+    account_id: "88888001"
+    account_type: "STOCK"
+    qmt_path: "D:\\中信建投QMT\\userdata_mini"
+    session_id: 101
+    is_active: true
+
+    risk:
+      max_single_amount: 500000.0
+      max_daily_amount: 5000000.0
+      max_position_ratio: 0.8
+      max_consecutive_rejects: 3
+      max_slippage_rate: 0.02
+      slippage_action: "cancel"
+      circuit_break_duration: 1800
+      auto_recover: true
+      max_daily_fuses: 3
+      allow_pre_market: false
+      trading_start: "09:30"
+      trading_end: "14:57"
+
+  # ────────────── 华泰证券 ──────────────
+  - broker_id: "ht"
+    broker_name: "华泰证券"
+    account_id: "88888002"
+    account_type: "STOCK"
+    qmt_path: "E:\\华泰QMT\\userdata_mini"
+    session_id: 102
+    is_active: true
+    risk:
+      max_single_amount: 500000.0
+      max_daily_amount: 5000000.0
+      max_position_ratio: 0.8
+      max_consecutive_rejects: 3
+      max_slippage_rate: 0.02
+      slippage_action: "cancel"
+      circuit_break_duration: 1800
+      auto_recover: true
+      max_daily_fuses: 3
+      allow_pre_market: false
+      trading_start: "09:30"
+      trading_end: "14:57"
+
+  # ────────────── 招商证券 ──────────────
+  - broker_id: "zs"
+    broker_name: "招商证券"
+    account_id: "88888003"
+    account_type: "STOCK"
+    qmt_path: "F:\\招商QMT\\userdata_mini"
+    session_id: 103
+    is_active: true
+    risk:
+      max_single_amount: 300000.0
+      max_daily_amount: 3000000.0
+      max_position_ratio: 0.8
+      max_consecutive_rejects: 3
+      max_slippage_rate: 0.02
+      slippage_action: "cancel"
+      circuit_break_duration: 1800
+      auto_recover: true
+      max_daily_fuses: 3
+      allow_pre_market: false
+      trading_start: "09:30"
+      trading_end: "14:57"
